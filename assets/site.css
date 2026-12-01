@@ -1,0 +1,42 @@
+/* Nordaube 3D: the brand layer over the kit (GROTTO-style identity, green version).
+   Faces come from the Adobe Fonts kit nem3whk: giramisu-variable (script),
+   neue-haas-grotesk-display 400 = 45 Light, 500 = 55 Roman; neue-haas-grotesk-text 400 = Roman, 500 = Medium. */
+:root {
+  --nd-nuit: #070d0f; --nd-vert: #044d34; --nd-aurore: #23a26f; --nd-lichen: #8bb39f; --nd-givre: #f5fcf9;
+  /* the signature gradient: night, deep green, aurora, lichen (a glow rising from the bottom) */
+  --nd-gradient: linear-gradient(180deg, #070d0f 0%, #070d0f 42%, #052a1e 64%, #0b5b3f 82%, #23a26f 95%, #8bb39f 100%);
+  --nd-gradient-deep: linear-gradient(180deg, #070d0f 0%, #070d0f 50%, #051f16 80%, #05281b 100%);
+  --font-script: "giramisu-variable", "Snell Roundhand", "Brush Script MT", cursive;
+  --nd-script-axes: "slnt" -18, "wdth" 130;
+}
+.nd-script { font-family: var(--font-script); font-variation-settings: var(--nd-script-axes); font-weight: 400;
+  font-style: normal; letter-spacing: 0; text-transform: none; line-height: 1; }
+.nd-3d { font-family: var(--font-display); font-weight: 500; text-transform: uppercase; letter-spacing: .16em; line-height: 1; }
+
+/* the wordmark in the bar */
+/* the lockup: the small 3D sits raised after the script, like an exponent */
+.nav__logo { align-items: flex-start; gap: 6px; white-space: nowrap; flex: none; }
+.nav__logo .nd-script { font-size: 36px; }
+.nav__logo .nd-3d { font-size: 12px; }
+
+/* capitals, as in the identity: section titles, labels, the bar, buttons */
+h2, .nav__link, .btn, .footer__col h3, .t-label { text-transform: uppercase; }
+h2 { letter-spacing: .004em; }
+.nav__link, .btn, .footer__col h3, .t-label { letter-spacing: .09em; }
+.btn { font-family: var(--font-text); font-weight: 500; }
+
+/* the statement label is a handwritten note ("a note from...") */
+.statement .t-label { font-family: var(--font-script); font-variation-settings: var(--nd-script-axes);
+  text-transform: none; letter-spacing: 0; font-size: clamp(34px, 3vw, 46px); line-height: 1.1; color: var(--accent); }
+
+/* the signature gradient: the work band and the closing */
+#realisations.ground-inverse { background-image: var(--nd-gradient); }
+footer.closing.ground-inverse { background-image: var(--nd-gradient-deep); }
+
+/* the closing: emblem and the oversized signature */
+.footer__brand { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.footer__emblem { width: 96px; height: 96px; flex: none; mix-blend-mode: screen; }
+.footer__mark { display: inline-flex; align-items: flex-start; gap: 8px; color: inherit; text-decoration: none; white-space: nowrap; }
+.footer__mark .nd-script { font-size: clamp(38px, 10vw, 76px); }
+.footer__mark .nd-3d { font-size: 14px; }
+@media (max-width: 639px) { .footer__emblem { width: 64px; height: 64px; } }
