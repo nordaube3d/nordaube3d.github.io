@@ -3,8 +3,8 @@
  "short_name": "Nordaube 3D",
  "start_url": "/",
  "display": "browser",
- "background_color": "#eef1ef",
- "theme_color": "#0b1a1d",
+ "background_color": "#f5fcf9",
+ "theme_color": "#f5fcf9",
  "icons": [
   {
    "src": "/icon-192.png",
